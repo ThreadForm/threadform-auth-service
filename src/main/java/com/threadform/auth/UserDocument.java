@@ -10,5 +10,11 @@ public record UserDocument(
 		@Id String id,
 		String email,
 		String passwordHash,
+		String firstName,
+		String lastName,
+		String phone,
+		String gender,
+		ShippingAddress address,
+		String profileImage,
 		Instant createdAt) {
 }
